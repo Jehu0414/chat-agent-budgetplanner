@@ -1,0 +1,155 @@
+body{
+
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f6f8;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+height:100vh;
+
+}
+
+/* MAIN APP */
+
+.app{
+
+width:500px;
+height:650px;
+
+background:white;
+
+border-radius:12px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+
+display:flex;
+flex-direction:column;
+
+overflow:hidden;
+
+}
+
+/* HEADER */
+
+.header{
+
+background:#2f80ed;
+color:white;
+
+padding:15px;
+
+text-align:center;
+
+}
+
+/* CHAT AREA */
+
+.chat-area{
+
+flex:1;
+
+padding:20px;
+
+overflow-y:auto;
+
+background:#f7f8fa;
+
+display:flex;
+flex-direction:column;
+
+}
+
+/* BOT MESSAGE */
+
+.bot-message{
+
+background:white;
+
+padding:12px;
+
+border-radius:14px;
+
+margin-bottom:10px;
+
+max-width:75%;
+
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+/* USER MESSAGE */
+
+.user-message{
+
+background:#2f80ed;
+
+color:white;
+
+padding:12px;
+
+border-radius:14px;
+
+margin-bottom:10px;
+
+max-width:75%;
+
+align-self:flex-end;
+
+}
+
+/* INPUT AREA */
+
+.input-area{
+
+display:flex;
+
+padding:10px;
+
+border-top:1px solid #ddd;
+
+}
+
+/* INPUT */
+
+.input-area input{
+
+flex:1;
+
+padding:10px;
+
+border-radius:8px;
+
+border:1px solid #ccc;
+
+outline:none;
+
+}
+
+/* BUTTON */
+
+.input-area button{
+
+margin-left:8px;
+
+padding:10px 16px;
+
+border:none;
+
+background:#2f80ed;
+
+color:white;
+
+border-radius:8px;
+
+cursor:pointer;
+
+}
+
+.input-area button:hover{
+
+background:#1c5fd1;
+
+}
